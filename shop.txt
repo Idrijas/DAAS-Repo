@@ -1,1 +1,3 @@
+Welcome to my shop!
+
 square pants = 100 euro
